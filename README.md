@@ -4,6 +4,19 @@
 
 In **Ashwake**, you decide when to round the next corner. In **Rift Vector**, the next corner comes to you.
 
+## Downloads
+
+| Game | Windows | Android · ARM64 |
+| --- | --- | --- |
+| Ashwake | [Download ZIP · 461 MB](https://github.com/donthompson567-arch/Ashwake-and-Rift-Vector/releases/download/ashwake-2026-12-21/Ashwake-Windows.zip) | [Download APK · 0.4.21 · 254 MB](https://github.com/donthompson567-arch/Ashwake-and-Rift-Vector/releases/download/ashwake-2026-12-21/Ashwake-0.4.21-Android-ARM64.apk) |
+| Rift Vector | [Download installer · 348 MB](https://github.com/donthompson567-arch/Ashwake-and-Rift-Vector/releases/download/rift-vector-2026-12-21/Rift-Vector-Windows-Setup.exe) | [Download APK · 173 MB](https://github.com/donthompson567-arch/Ashwake-and-Rift-Vector/releases/download/rift-vector-2026-12-21/Rift-Vector-Android.apk) |
+
+**Windows** — For Ashwake, extract the full ZIP and launch `Windows/Ashwake.exe`. For Rift Vector, run the setup wizard.
+
+**Android** — Open the APK on your ARM64 phone or tablet and follow the installation prompts.
+
+[Release notes and SHA-256 checksums](https://github.com/donthompson567-arch/Ashwake-and-Rift-Vector/releases)
+
 ## Ashwake
 
 *Science fiction · First-person shooter*
@@ -17,13 +30,6 @@ Explore an industrial mining complex with a pulse carbine in hand. In the intake
 *Arcade · On-rails space shooter*
 
 Your ship follows a fixed route, but you choose where to fly within it. Line up a shot, dodge incoming fire, and look ahead for the next opening. Stay on one target too long and you may miss your chance to get clear.
-
-## Downloads
-
-| Game | Windows | Android |
-| --- | --- | --- |
-| Ashwake | Pending release | Pending release |
-| Rift Vector | Pending release | Pending release |
 
 ## Report a problem
 
